@@ -1,6 +1,8 @@
 # Maram Alzahrani
 
-**AI Engineer · Applied ML, Explainable AI & LLM Evaluation**
+**AI Engineer · Explainable AI & LLM Evaluation**
+
+*I build AI systems you can test and understand.*
 
 ## Selected projects
 

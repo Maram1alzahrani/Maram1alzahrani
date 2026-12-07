@@ -2,8 +2,6 @@
 
 **AI Engineer · Explainable AI & LLM Evaluation**
 
-<p align="center"><em>I build AI that shows its work.</em></p>
-
 ## Selected projects
 
 <table>

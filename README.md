@@ -2,7 +2,7 @@
 
 **AI Engineer · Explainable AI & LLM Evaluation**
 
-*I build AI systems you can test and understand.*
+<p align="center"><em>I build AI that shows its work.</em></p>
 
 ## Selected projects
 

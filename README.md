@@ -21,9 +21,9 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Maram1alzahrani/LLM-Judge-XAI-Evaluation">LLM Judge for XAI Evaluation</a></h3>
-      <p>A 600-case experiment testing how SHAP explanations affect an LLM judge’s ability to spot classifier errors.</p>
-      <p><a href="https://github.com/Maram1alzahrani/LLM-Judge-XAI-Evaluation/blob/main/results/metrics.csv">View experiment results</a></p>
+      <h3><a href="https://github.com/Maram1alzahrani/zatca-compliance-agent">ZATCA Compliance Agent</a></h3>
+      <p>Checks Saudi e-invoices before submission, cites the official rule behind each finding, and corrects derived amounts after human approval.</p>
+      <p><strong>Tool-Using Agents · E-Invoicing</strong></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Maram1alzahrani/MedGuard">MedGuard AI</a></h3>

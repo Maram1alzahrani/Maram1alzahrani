@@ -1,8 +1,6 @@
-<h1 align="center">Maram Alzahrani</h1>
+# Maram Alzahrani
 
-<p align="center"><strong>AI Engineer</strong></p>
-
-<p align="center">Applied Machine Learning · Explainable AI · LLM Evaluation</p>
+**AI Engineer · Applied ML, Explainable AI & LLM Evaluation**
 
 ## Selected projects
 

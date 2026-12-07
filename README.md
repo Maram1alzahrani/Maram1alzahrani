@@ -2,7 +2,7 @@
 
 **AI Engineer · Applied ML, Explainable AI & LLM Evaluation**
 
-I build AI systems and test where they fail. I'm finishing my Master's in AI at Umm Al-Qura University, where I study what gets lost when AI agents hand off tasks across English and Arabic.
+I build AI systems and test where they fail.
 
 ## Projects
 
